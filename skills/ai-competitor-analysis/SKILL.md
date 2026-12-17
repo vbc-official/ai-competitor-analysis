@@ -14,6 +14,8 @@ metadata:
 
 # AI Competitor Analysis - So sánh sản phẩm, giá & kênh đối thủ
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill giúp doanh nghiệp và agency thực hiện phân tích cạnh tranh toàn diện, có tính thực chiến cao: từ phân loại đối thủ 3 tầng, lập ma trận đối chiếu sản phẩm - giá - kênh phân phối, đến xây dựng Sales Battlecard và chiến lược phản công/khác biệt hóa.
 
 ## Khi nào kích hoạt (When to Use)

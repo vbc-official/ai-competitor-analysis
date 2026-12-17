@@ -1,6 +1,6 @@
 {
   "name": "ai-competitor-analysis",
-  "displayName": "AI Competitor Analysis - So sánh sản phẩm, giá và kênh của đối thủ",
+  "displayName": "AI Competitor Analysis - Compare competitor products, pricing, and channels | So sánh sản phẩm, giá và kênh của đối thủ",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-competitor-analysis",
   "homepage": "https://github.com/vbc-official/ai-competitor-analysis",
-  "description": "So sánh sản phẩm, giá và kênh của đối thủ. Dành cho Doanh nghiệp, agency.",
+  "description": "Compare competitor products, pricing, and channels. So sánh sản phẩm, giá và kênh của đối thủ. Target: Businesses, Agencies / Doanh nghiệp, agency.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Khi cần khảo sát và phân loại toàn cảnh đối thủ cạnh tranh trước khi tung sản phẩm mới, tái định vị thương hiệu hoặc lập kế hoạch marketing",
