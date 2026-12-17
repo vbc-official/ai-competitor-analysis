@@ -1,14 +1,14 @@
-# Templates & Ví dụ thực tế — AI Competitor Analysis
+# Templates & Ví dụ thực tế - AI Competitor Analysis
 
 Tài liệu gồm các mẫu ma trận so sánh, Sales Battlecard và một ví dụ phân tích đối thủ cạnh tranh hoàn chỉnh tại thị trường Việt Nam.
 
 ---
 
-## Template 1: Bản đồ 3 tầng & Ma trận Sản phẩm – Giá – Kênh
+## Template 1: Bản đồ 3 tầng & Ma trận Sản phẩm - Giá - Kênh
 
 ### Phân loại đối thủ 3 tầng
-- **Tầng 1 (Trực tiếp)**: `{Tên ĐT 1}`, `{Tên ĐT 2}` — cùng giải pháp, cùng giải quyết một nhóm khách hàng mục tiêu.
-- **Tầng 2 (Gián tiếp)**: `{Tên ĐT 3}` — cùng giải quyết một nhu cầu cốt lõi nhưng khác mô hình/mức giá.
+- **Tầng 1 (Trực tiếp)**: `{Tên ĐT 1}`, `{Tên ĐT 2}` - cùng giải pháp, cùng giải quyết một nhóm khách hàng mục tiêu.
+- **Tầng 2 (Gián tiếp)**: `{Tên ĐT 3}` - cùng giải quyết một nhu cầu cốt lõi nhưng khác mô hình/mức giá.
 - **Tầng 3 (Thay thế)**: `{Cách tự làm / Excel / Thuê ngoài thủ công}`.
 
 ### Ma trận so sánh chi tiết
@@ -29,7 +29,7 @@ Tài liệu gồm các mẫu ma trận so sánh, Sales Battlecard và một ví 
 1. **Điểm mạnh thật của đối thủ (Thừa nhận khéo)**:
    - `{VD: Thương hiệu lâu năm, nhiều tính năng nâng cao cho tập đoàn lớn.}`
 2. **Điểm yếu / Bẫy triển khai (Khai thác)**:
-   - `{VD: Thời gian triển khai 4–6 tuần, phí tùy biến cao, hỗ trợ kỹ thuật chậm ngoài giờ.}`
+   - `{VD: Thời gian triển khai 4-6 tuần, phí tùy biến cao, hỗ trợ kỹ thuật chậm ngoài giờ.}`
 3. **Câu hỏi gợi mở (Discovery Questions) để khách hàng tự nhận ra**:
    - *"Bên anh/chị dự kiến mất bao lâu để toàn bộ nhân sự vận hành trơn tru mà không cần thuê thêm IT hỗ trợ?"*
    - *"Khi phát sinh nhu cầu mở rộng thêm chi nhánh hoặc tài khoản trong 6 tháng tới, chi phí cộng thêm dự kiến là bao nhiêu?"*
@@ -39,7 +39,7 @@ Tài liệu gồm các mẫu ma trận so sánh, Sales Battlecard và một ví 
 
 ---
 
-## Ví dụ thực tế (Worked Example — Phần mềm Quản lý Bán hàng Đa kênh cho Shop Thời trang VN)
+## Ví dụ thực tế (Worked Example - Phần mềm Quản lý Bán hàng Đa kênh cho Shop Thời trang VN)
 
 **Ngữ cảnh**: Thương hiệu phần mềm mới **OmniFlow** (giá 390.000đ/tháng, mạnh về tự động hóa chốt đơn Livestream TikTok/Facebook & kết nối vận chuyển) đối đầu với các đối thủ tại Việt Nam.
 
@@ -51,7 +51,7 @@ Tài liệu gồm các mẫu ma trận so sánh, Sales Battlecard và một ví 
 ### 2. Khoảng trống định vị (White Space)
 - Trên 2 trục `Độ dễ dùng cho đội Livestream (Thấp -> Cao)` và `Chi phí tổng thể/tháng (Thấp -> Cao)`:
   - Các ông lớn POS mạnh về quản lý kho cửa hàng offline nhưng giao diện chốt đơn livestream còn nhiều bước.
-  - **OmniFlow** chọn định vị **"Chốt đơn Livestream & Đồng bộ kho trong 30 giây — Không phí ẩn"**.
+  - **OmniFlow** chọn định vị **"Chốt đơn Livestream & Đồng bộ kho trong 30 giây - Không phí ẩn"**.
 
 ### 3. Kế hoạch phản công 60 ngày
 - **Sản phẩm**: Ra mắt tính năng quét mã vận đơn trả hàng hoàn tự động (giải quyết nỗi đau lớn nhất của shop thời trang).
