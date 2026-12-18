@@ -1,15 +1,7 @@
 ---
 name: ai-competitor-analysis
-description: "So sánh sản phẩm, giá và kênh của đối thủ: lập bản đồ đối thủ 3 tầng (Trực tiếp, Gián tiếp, Thay thế), ma trận so sánh Tính năng/Giá/Kênh, phân tích SWOT & bản đồ định vị, battlecard cho đội ngũ bán hàng và đề xuất chiến lược khác biệt hóa."
-metadata:
-  code: "AI-52"
-  title: "AI Competitor Analysis"
-  group: "Có thể thu phí"
-  priority: null
-  score: null
-  target_users: "Doanh nghiệp, agency"
-  menu_categories: ["New Skills", "Marketing", "Data & Analytics"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Competitor Analysis: So sánh sản phẩm, giá và kênh của đối thủ: lập bản đồ đối thủ 3 tầng (Trực tiếp, Gián tiếp, Thay thế), ma trận so sánh Tính năng/Giá/Kênh, phân tích SWOT & bản đồ định vị, battlecard cho đội ngũ bán hàng và đề xuất chiến lược khác biệt hóa.
 ---
 
 # AI Competitor Analysis - So sánh sản phẩm, giá & kênh đối thủ
