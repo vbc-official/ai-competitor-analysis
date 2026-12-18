@@ -1,7 +1,7 @@
 ---
 name: ai-competitor-analysis
 description: >-
-  Use when applying AI Competitor Analysis: So sánh sản phẩm, giá và kênh của đối thủ: lập bản đồ đối thủ 3 tầng (Trực tiếp, Gián tiếp, Thay thế), ma trận so sánh Tính năng/Giá/Kênh, phân tích SWOT & bản đồ định vị, battlecard cho đội ngũ bán hàng và đề xuất chiến lược khác biệt hóa.
+  Use when you need to compare competitor products, pricing, and channels | Kích hoạt khi cần so sánh sản phẩm, giá và kênh của đối thủ.
 ---
 
 # AI Competitor Analysis - So sánh sản phẩm, giá & kênh đối thủ

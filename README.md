@@ -57,6 +57,14 @@ Copy `skills/ai-competitor-analysis/` into `~/.gemini/config/skills/`, `~/.claud
 - *"Khi cần bảng so sánh chi tiết về tính năng, cấu trúc giá (pricing tiers), chính sách khuyến mãi và kênh bán hàng/truyền thông của 3-5 đối thủ chính"*
 - *"Khi đội ngũ kinh doanh (Sales) gặp khó khăn khi đối đầu trực tiếp với đối thủ và cần bộ Battlecard để xử lý từ chối"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Compare competitor products, pricing, and channels
+- **Target Audience:** Businesses, Agencies
+- **Operating Manual:** See [skills/ai-competitor-analysis/SKILL.md](./skills/ai-competitor-analysis/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-competitor-analysis to compare competitor products, pricing, and channels."*
+
 ---
 
 ## License / Giấy phép

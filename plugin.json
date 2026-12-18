@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-competitor-analysis",
   "homepage": "https://github.com/vbc-official",
-  "description": "Compare competitor products, pricing, and channels. So sánh sản phẩm, giá và kênh của đối thủ. Target: Businesses, Agencies / Doanh nghiệp, agency.",
+  "description": "Compare competitor products, pricing, and channels | So sánh sản phẩm, giá và kênh của đối thủ",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Khi cần khảo sát và phân loại toàn cảnh đối thủ cạnh tranh trước khi tung sản phẩm mới, tái định vị thương hiệu hoặc lập kế hoạch marketing",
